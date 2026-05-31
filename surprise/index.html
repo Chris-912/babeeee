@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Surprise #2 — For Lucy</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Outfit:wght@400;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/surprise.css" />
+</head>
+<body>
+  <div class="star-layer" id="starLayer" aria-hidden="true"></div>
+  <div class="glow glow-a"></div>
+  <div class="glow glow-b"></div>
+
+  <header class="top-bar">
+    <a href="../index.html" class="top-link">← The book</a>
+    <span class="music-label" id="musicLabel">♪ Loading…</span>
+    <button type="button" class="btn-icon" id="btnMute" aria-label="Toggle music">🔊</button>
+  </header>
+
+  <!-- Splash -->
+  <section class="screen screen-splash is-active" id="screenSplash">
+    <div class="splash-inner">
+      <p class="splash-badge">Surprise #2</p>
+      <h1 class="splash-title">Hey <span id="heroName">Lucy</span></h1>
+      <p class="splash-tag" id="heroTag">Round two. More games. More us.</p>
+      <p class="splash-sub">Three games. Your photos. Our songs. Go.</p>
+      <button type="button" class="btn-main" id="btnEnter">Enter the arcade ✨</button>
+    </div>
+  </section>
+
+  <!-- Hub -->
+  <section class="screen screen-hub" id="screenHub">
+    <h2 class="hub-title">Pick your game</h2>
+    <p class="hub-sub">Every game uses our photos — music keeps playing</p>
+    <div class="game-cards">
+      <button type="button" class="game-card" data-game="memory">
+        <span class="game-icon">🃏</span>
+        <strong>Memory Match</strong>
+        <span>Flip cards &amp; find photo pairs</span>
+      </button>
+      <button type="button" class="game-card" data-game="quiz">
+        <span class="game-icon">💭</span>
+        <strong>Guess the Memory</strong>
+        <span>Match captions to our photos</span>
+      </button>
+      <button type="button" class="game-card" data-game="wheel">
+        <span class="game-icon">🎡</span>
+        <strong>Love Wheel</strong>
+        <span>Spin for a photo &amp; a prize</span>
+      </button>
+    </div>
+    <div class="photo-strip" aria-hidden="true">
+      <div class="photo-strip-track">
+        <img src="../images/photo01.jpg" alt="" /><img src="../images/photo05.jpg" alt="" />
+        <img src="../images/photo09.jpg" alt="" /><img src="../images/photo13.jpg" alt="" />
+        <img src="../images/photo17.jpg" alt="" /><img src="../images/photo03.jpg" alt="" />
+        <img src="../images/photo07.jpg" alt="" /><img src="../images/photo11.jpg" alt="" />
+        <img src="../images/photo01.jpg" alt="" /><img src="../images/photo05.jpg" alt="" />
+        <img src="../images/photo09.jpg" alt="" /><img src="../images/photo13.jpg" alt="" />
+      </div>
+    </div>
+  </section>
+
+  <!-- Active game -->
+  <section class="screen screen-game" id="screenGame">
+    <div class="game-mount" id="gameMount"></div>
+  </section>
+
+  <div class="toast" id="toast" role="status"></div>
+
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>
